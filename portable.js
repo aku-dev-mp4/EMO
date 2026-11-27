@@ -1,6 +1,6 @@
 (() => {
   const root = new URL(".", document.currentScript.src)
-  const pages = new Set(["404","chapitre-1---introduction-à-l'économie-et-au-management-des-organisations","chapitre-2---contours-de-l'entreprise","chapitre-3---organisation-de-l'entreprise","emos1","index","prise-de-notes/emo---chapitre-1","prise-de-notes/emo---intro","prise-de-notes/index","prise-de-notes/notes-cm-13-11-26","prise-de-notes/notes-cm-20-10-26","prise-de-notes/notes-cm-20-11-26","prise-de-notes/notes-cm-23-10-26","tags/brouillon","tags/cours","tags/emo","tags/index","tags/l1","tags/management"])
+  const pages = new Set(["404","chapitre-1---introduction-à-l'économie-et-au-management-des-organisations","chapitre-2---contours-de-l'entreprise","chapitre-3---organisation-de-l'entreprise","emos1","index","prise-de-notes/emo---chapitre-1","prise-de-notes/emo---intro","prise-de-notes/index","prise-de-notes/notes-cm-13-11-26","prise-de-notes/notes-cm-20-10-26","prise-de-notes/notes-cm-20-11-26","prise-de-notes/notes-cm-23-10-26","prise-de-notes/notes-cm-27-11-26","tags/brouillon","tags/cours","tags/emo","tags/index","tags/l1","tags/management"])
   // Racine réelle du site, quel que soit le sous-dossier. Posée avant les scripts de Quartz
   // à chaque navigation (ce script est le premier chargé, donc le premier écouteur).
   const setBase = () => { if (document.body) document.body.dataset.basepath = root.pathname.replace(/\/$/, "") }
